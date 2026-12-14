@@ -1,16 +1,53 @@
-# React + Vite
+# DripGestión: landing
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Página de presentación de DripGestión, el sistema de gestión para distribuidoras de agua, soda, hielo y bebidas. Explica qué hace, muestra los planes y lleva al visitante a pedir una demo por WhatsApp.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+React 19, Vite, Tailwind CSS v4 y lucide-react. Es una sola página, sin backend.
 
-## React Compiler
+## Cómo correrla
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev      # servidor de desarrollo
+npm run build    # genera dist/
+npm run preview  # sirve dist/ para probarlo
+npm run lint     # oxlint
+```
 
-## Expanding the Oxlint configuration
+## Qué se edita sin tocar los componentes
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Todo vive en [`src/config/site.js`](src/config/site.js):
+
+| Dato | Constante |
+|---|---|
+| Número de WhatsApp (solo dígitos, con código de país) | `WHATSAPP_NUMBER` |
+| Mensajes que abre cada botón | `WA_MESSAGES` |
+| ID de YouTube del video de la demo | `DEMO_VIDEO_ID` |
+| Planes: nombre, precio, límites y lista de características | `PLANS` |
+| Nota al pie de los precios | `PRICING_NOTE` |
+
+Los precios (en pesos argentinos, por mes) son los confirmados el 2026-12-14. Los planes se cobran desde el panel SuperAdmin de la app; si cambian allá, hay que actualizarlos también acá.
+
+## Antes de publicar
+
+- Cargar el número real de WhatsApp: mientras sea el de ejemplo (`5490000000000`) los botones abren WhatsApp sin destinatario, y en desarrollo se muestra un aviso en la consola.
+- Cargar `DEMO_VIDEO_ID`. Si es `null`, la sección del video muestra un aviso en lugar del video.
+
+## Estructura
+
+```
+src/
+  App.jsx            orden de las secciones
+  config/site.js     datos editables
+  components/
+    Navbar, HeroSection, ProblemSolutionSection, FeaturesSection,
+    DayOfDeliverySection, VideoDemoSection, SavingsCalculatorSection,
+    PricingSection, FaqSection, FooterSection, FloatingWhatsApp
+    PhoneMockup      maqueta del celular del hero (datos de ejemplo)
+    Reveal           animación de entrada al hacer scroll
+public/              logos e íconos
+```
+
+Los nombres y montos que aparecen en las maquetas son de ejemplo y no corresponden a ningún cliente real.
