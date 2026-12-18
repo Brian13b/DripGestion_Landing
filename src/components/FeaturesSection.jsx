@@ -31,7 +31,7 @@ const FEATURES = [
     shot: { id: 'tAuditoria', full: 'auditoria', alt: 'Auditoría de caja con el total del mes por método de pago', pos: '0% 0%' } },
   { icon: UserCog, title: 'Equipo con permisos', text: 'El repartidor ve su ruta; el administrador ve precios, equipo y toda la caja.',
     shot: { id: 'tEquipo', full: 'equipo', alt: 'Equipo con administradores y repartidores', pos: '0% 0%' } },
-  { icon: Store, title: 'Portal para tus clientes', text: 'Cada cliente consulta su saldo y te pide por WhatsApp. Lleva tu logo y tus colores.',
+  { icon: Store, title: 'Portal para tus clientes', text: 'Cada cliente consulta su saldo y te pide por WhatsApp. En el plan Completo, con tu logo y tus colores.',
     shot: { id: 'tPortal', full: 'portal', alt: 'Portal del cliente con saldo a favor y envases', pos: '50% 50%' } },
 ];
 

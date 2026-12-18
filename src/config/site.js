@@ -44,6 +44,7 @@ export const PLANS = [
       'Catálogo y precios',
       'Control de envases retornables',
       'Cobros y cuenta corriente',
+      'Cierre de caja del día',
     ],
   },
   {
@@ -55,9 +56,8 @@ export const PLANS = [
     features: [
       'Hasta 3 repartidores',
       'Todo lo del plan Básico',
-      'Auditoría y cierre de caja por recorrido',
+      'Auditoría del equipo: caja por repartidor y por mes',
       'Portal para que tus clientes vean su saldo',
-      'Tu logo y tus colores en el portal',
       'Métricas del negocio',
     ],
   },
@@ -69,6 +69,7 @@ export const PLANS = [
     features: [
       'Repartidores sin límite',
       'Todo lo del plan Avanzado',
+      'Tu logo y tus colores en el portal',
       'Subdominio propio para tu portal',
       'Soporte por WhatsApp con prioridad',
     ],
