@@ -1,5 +1,5 @@
 import { ArrowRight, CheckCircle2, Recycle } from 'lucide-react';
-import { PhoneMockup } from './PhoneMockup';
+import { PhoneShot } from './Shot';
 import { WhatsAppIcon } from './WhatsAppIcon';
 import { whatsappUrl, WA_MESSAGES } from '../config/site';
 
@@ -73,18 +73,24 @@ export function HeroSection() {
 
         <div className="rise relative flex justify-center" style={delay(150)}>
           <div className="relative">
-            <PhoneMockup />
+            <PhoneShot
+              id="reparto"
+              alt="Pantalla del repartidor en DripGestión: recorrido en curso, con el saldo y los envases prestados del cliente"
+              className="w-64 sm:w-72"
+              zoom={false}
+              priority
+            />
             <div className="glass pop-in hidden sm:block absolute -left-16 top-[56%] rounded-2xl px-4 py-3 max-w-48" style={delay(550)}>
               <p className="flex items-center gap-1.5 text-[11px] font-bold text-ember-dark">
                 <Recycle size={13} aria-hidden="true" /> Saldo de envases
               </p>
-              <p className="text-sm font-extrabold leading-snug">Almacén Don Juan debe 3 bidones</p>
+              <p className="text-sm font-extrabold leading-snug">Tiene 2 bidones de 20L prestados</p>
             </div>
             <div className="glass pop-in hidden sm:block absolute -right-14 top-24 rounded-2xl px-4 py-3" style={delay(700)}>
               <p className="flex items-center gap-1.5 text-[11px] font-bold text-emerald-800">
                 <CheckCircle2 size={14} aria-hidden="true" /> Cobro registrado
               </p>
-              <p className="text-sm font-extrabold">Transferencia · $21.400</p>
+              <p className="text-sm font-extrabold">Efectivo · $50.000</p>
             </div>
           </div>
         </div>

@@ -5,6 +5,8 @@ import { ProblemSolutionSection } from './components/ProblemSolutionSection';
 import { FeaturesSection } from './components/FeaturesSection';
 import { DayOfDeliverySection } from './components/DayOfDeliverySection';
 import { VideoDemoSection } from './components/VideoDemoSection';
+import { OwnerSection } from './components/OwnerSection';
+import { ClientPortalSection } from './components/ClientPortalSection';
 import { SavingsCalculatorSection } from './components/SavingsCalculatorSection';
 import { PricingSection } from './components/PricingSection';
 import { FaqSection } from './components/FaqSection';
@@ -34,6 +36,8 @@ export default function App() {
         <FeaturesSection />
         <DayOfDeliverySection />
         <VideoDemoSection />
+        <OwnerSection />
+        <ClientPortalSection />
         <SavingsCalculatorSection />
         <PricingSection />
         <FaqSection />
