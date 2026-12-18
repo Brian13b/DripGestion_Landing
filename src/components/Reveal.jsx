@@ -3,10 +3,6 @@ import { useEffect, useRef, useState } from 'react';
 const prefersReducedMotion = () =>
   typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-/**
- * Aparece una vez al entrar en pantalla: fade + 12px de desplazamiento, 450ms ease-out.
- * `delay` sirve para escalonar (usar pasos cortos, 40–80ms).
- */
 export function Reveal({ children, delay = 0, className = '' }) {
   const ref = useRef(null);
   const [visible, setVisible] = useState(prefersReducedMotion);

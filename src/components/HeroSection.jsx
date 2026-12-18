@@ -77,7 +77,6 @@ export function HeroSection() {
               id="reparto"
               alt="Pantalla del repartidor en DripGestión: recorrido en curso, con el saldo y los envases prestados del cliente"
               className="w-64 sm:w-72"
-              zoom={false}
               priority
             />
             <div className="glass pop-in hidden sm:block absolute -left-16 top-[56%] rounded-2xl px-4 py-3 max-w-48" style={delay(550)}>

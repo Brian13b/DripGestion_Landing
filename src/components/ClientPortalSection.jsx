@@ -1,13 +1,12 @@
-import { Wallet, Recycle, ShoppingBag, Palette } from 'lucide-react';
+import { Wallet, Recycle, ShoppingBag } from 'lucide-react';
 import { Reveal } from './Reveal';
-import { PhoneShot, BrowserShot, Zoomable } from './Shot';
+import { PhoneShot, BrowserShot, Callout } from './Shot';
 import { SHOTS } from '../config/shots';
 
 const PUNTOS = [
   { icon: Wallet, text: 'Ven su saldo y sus últimos movimientos, sin llamarte.' },
   { icon: Recycle, text: 'Saben cuántos envases tienen prestados.' },
   { icon: ShoppingBag, text: 'Te hacen el pedido desde el portal o por WhatsApp.' },
-  { icon: Palette, text: 'Lleva tu logo y tus colores.' },
 ];
 
 export function ClientPortalSection() {
@@ -18,6 +17,12 @@ export function ClientPortalSection() {
         <Reveal className="order-2 lg:order-1">
           <div className="relative mx-auto w-64 sm:w-72">
             <PhoneShot id="portal" alt="Portal del cliente: saldo a favor, envases prestados y botones para hacer un pedido" className="w-full" />
+            <Callout icon={Recycle} label="Envases" className="-right-24 top-[52%] max-w-44" style={{ animationDelay: '300ms' }}>
+              Cuántos tiene prestados
+            </Callout>
+            <Callout icon={ShoppingBag} label="Pedido" tone="ok" className="-left-24 bottom-24 max-w-44" style={{ animationDelay: '450ms' }}>
+              Lo hace desde el celular
+            </Callout>
           </div>
         </Reveal>
 
@@ -65,17 +70,16 @@ export function ClientPortalSection() {
         <Reveal delay={80}>
           <div className="relative mx-auto w-56 sm:w-64 pb-16">
             <PhoneShot id="calendarioCel" alt="Calendario del repartidor con los avisos de turnos activados" className="w-full" />
-            <Zoomable shot={aviso} alt="Notificación en el celular: Nuevos turnos asignados" className="absolute -bottom-0 left-1/2 w-[135%] -translate-x-1/2 rounded-[30px] shadow-2xl shadow-ink/30">
-              <img
-                src={aviso.src}
-                width={aviso.w}
-                height={aviso.h}
-                alt="Notificación en el celular: Nuevos turnos asignados"
-                loading="lazy"
-                decoding="async"
-                className="block h-auto w-full rounded-[30px]"
-              />
-            </Zoomable>
+            <img
+              src={aviso.src}
+              width={aviso.w}
+              height={aviso.h}
+              alt="Notificación en el celular: Nuevos turnos asignados"
+              loading="lazy"
+              decoding="async"
+              draggable="false"
+              className="absolute bottom-0 left-1/2 block h-auto w-[135%] -translate-x-1/2 select-none rounded-[30px] shadow-2xl shadow-ink/30"
+            />
           </div>
         </Reveal>
       </div>

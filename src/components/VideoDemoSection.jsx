@@ -3,7 +3,6 @@ import { CalendarClock, Route } from 'lucide-react';
 import { Reveal } from './Reveal';
 import { DEMO_VIDEO_ID } from '../config/site';
 
-// Clips grabados en el panel de la app (datos personales ocultados).
 const CLIPS = [
   {
     id: 'reparto',
@@ -93,7 +92,7 @@ export function VideoDemoSection() {
                 </div>
                 <video
                   key={clip.id}
-                  className="block aspect-[1280/610] w-full bg-ink-soft"
+                  className="block aspect-1280/610 w-full bg-ink-soft"
                   src={clip.src}
                   poster={clip.poster}
                   width={1280}

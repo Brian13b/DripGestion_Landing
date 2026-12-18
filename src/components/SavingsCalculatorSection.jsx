@@ -4,9 +4,6 @@ import { Reveal } from './Reveal';
 import { WhatsAppIcon } from './WhatsAppIcon';
 import { formatARS, whatsappUrl, WA_MESSAGES } from '../config/site';
 
-// Es una estimación con TUS números: no promete un ahorro, muestra cuánto tiempo
-// y plata se van hoy en anotar, pasar en limpio y cuadrar la caja.
-
 function Slider({ id, label, value, min, max, step, onChange, format }) {
   const fill = ((value - min) / (max - min)) * 100;
   return (

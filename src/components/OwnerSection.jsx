@@ -1,6 +1,6 @@
-import { ClipboardCheck, Boxes, CalendarDays } from 'lucide-react';
+import { ClipboardCheck, Boxes, CalendarDays, AlertTriangle, BookOpen } from 'lucide-react';
 import { Reveal } from './Reveal';
-import { BrowserShot } from './Shot';
+import { BrowserShot, Callout } from './Shot';
 
 const PUNTOS = [
   {
@@ -58,6 +58,12 @@ export function OwnerSection() {
             <div className="absolute bottom-0 right-0 w-[72%]">
               <BrowserShot id="stock" alt="Stock en depósito y en camiones, con alerta de producto bajo el mínimo" />
             </div>
+            <Callout icon={BookOpen} label="A cuenta" className="-left-6 top-20 max-w-44" style={{ animationDelay: '300ms' }}>
+              Lo que quedó fiado, por día
+            </Callout>
+            <Callout icon={AlertTriangle} label="Stock bajo" className="right-2 bottom-[58%] max-w-44" style={{ animationDelay: '450ms' }}>
+              Aviso bajo el mínimo
+            </Callout>
           </div>
         </Reveal>
       </div>

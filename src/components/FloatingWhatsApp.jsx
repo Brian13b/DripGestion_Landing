@@ -1,7 +1,6 @@
 import { WhatsAppIcon } from './WhatsAppIcon';
 import { whatsappUrl, WA_MESSAGES } from '../config/site';
 
-/** Botón fijo de contacto. Aparece con un fade corto y no tiene animación infinita. */
 export function FloatingWhatsApp() {
   return (
     <a

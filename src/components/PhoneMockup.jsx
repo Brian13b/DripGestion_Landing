@@ -1,9 +1,5 @@
 import { Users, Package, Wallet, BookOpen, LayoutGrid, MapPin, Tag, User } from 'lucide-react';
 
-/**
- * Maqueta de la pantalla de inicio de la app. Los datos son de ejemplo
- * (no representan a ningún cliente real).
- */
 const ACTIVIDAD = [
   { nombre: 'Almacén Don Juan', detalle: '3 bidones 20L · 2 packs soda', monto: '$21.400', estado: 'Entregado', tono: 'ok' },
   { nombre: 'Kiosco El Paso', detalle: '1 cajón cerveza · hielo x4', monto: '$38.900', estado: 'Pendiente', tono: 'pend' },

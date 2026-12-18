@@ -79,50 +79,5 @@ export const SHOTS = {
     "src": "/capturas/resumen.webp",
     "w": 1170,
     "h": 2532
-  },
-  "tMapa": {
-    "src": "/capturas/tMapa.webp",
-    "w": 824,
-    "h": 580
-  },
-  "tEnvases": {
-    "src": "/capturas/tEnvases.webp",
-    "w": 900,
-    "h": 257
-  },
-  "tCliente": {
-    "src": "/capturas/tCliente.webp",
-    "w": 700,
-    "h": 281
-  },
-  "tProductos": {
-    "src": "/capturas/tProductos.webp",
-    "w": 700,
-    "h": 255
-  },
-  "tCobro": {
-    "src": "/capturas/tCobro.webp",
-    "w": 650,
-    "h": 404
-  },
-  "tAuditoria": {
-    "src": "/capturas/tAuditoria.webp",
-    "w": 700,
-    "h": 409
-  },
-  "tEquipo": {
-    "src": "/capturas/tEquipo.webp",
-    "w": 700,
-    "h": 324
-  },
-  "rutaModal": {
-    "src": "/capturas/rutaModal.webp",
-    "w": 580,
-    "h": 835
-  },
-  "tPortal": {
-    "src": "/capturas/tPortal.webp",
-    "w": 590,
-    "h": 405
   }
 };
